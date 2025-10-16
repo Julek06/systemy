@@ -1,0 +1,3 @@
+Pierwsza linijka w pliku2
+Druga linijka w pliku2
+Trzecia linijka w pliku2

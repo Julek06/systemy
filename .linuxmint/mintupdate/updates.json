@@ -1,0 +1,47 @@
+{
+  "updates": {
+    "containerd-app": {
+      "type": "package",
+      "since": "2025.10.10",
+      "days": 2
+    },
+    "docker.io-app": {
+      "type": "package",
+      "since": "2025.10.10",
+      "days": 2
+    },
+    "firefox": {
+      "type": "security",
+      "since": "2025.10.10",
+      "days": 2
+    },
+    "firmware-sof": {
+      "type": "kernel",
+      "since": "2025.10.10",
+      "days": 2
+    },
+    "runc-app": {
+      "type": "package",
+      "since": "2025.10.10",
+      "days": 2
+    },
+    "systemd": {
+      "type": "package",
+      "since": "2025.10.10",
+      "days": 2
+    },
+    "tcpdump": {
+      "type": "package",
+      "since": "2025.10.10",
+      "days": 2
+    },
+    "webkit2gtk": {
+      "type": "security",
+      "since": "2025.10.10",
+      "days": 2
+    }
+  },
+  "version": 1,
+  "checked": "2025.10.16",
+  "notified": "2025.10.06"
+}

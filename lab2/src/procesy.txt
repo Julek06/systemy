@@ -1,0 +1,203 @@
+UID          PID    PPID  C STIME TTY          TIME CMD
+root           1       0  0 13:51 ?        00:00:01 /sbin/init splash
+root           2       0  0 13:51 ?        00:00:00 [kthreadd]
+root           3       2  0 13:51 ?        00:00:00 [pool_workqueue_release]
+root           4       2  0 13:51 ?        00:00:00 [kworker/R-rcu_gp]
+root           5       2  0 13:51 ?        00:00:00 [kworker/R-sync_wq]
+root           6       2  0 13:51 ?        00:00:00 [kworker/R-kvfree_rcu_reclaim]
+root           7       2  0 13:51 ?        00:00:00 [kworker/R-slub_flushwq]
+root           8       2  0 13:51 ?        00:00:00 [kworker/R-netns]
+root          12       2  0 13:51 ?        00:00:00 [kworker/u8:0-ipv6_addrconf]
+root          13       2  0 13:51 ?        00:00:00 [kworker/R-mm_percpu_wq]
+root          14       2  0 13:51 ?        00:00:00 [rcu_tasks_kthread]
+root          15       2  0 13:51 ?        00:00:00 [rcu_tasks_rude_kthread]
+root          16       2  0 13:51 ?        00:00:00 [rcu_tasks_trace_kthread]
+root          17       2  0 13:51 ?        00:00:00 [ksoftirqd/0]
+root          18       2  0 13:51 ?        00:00:02 [rcu_preempt]
+root          19       2  0 13:51 ?        00:00:00 [rcu_exp_par_gp_kthread_worker/0]
+root          20       2  0 13:51 ?        00:00:00 [rcu_exp_gp_kthread_worker]
+root          21       2  0 13:51 ?        00:00:00 [migration/0]
+root          22       2  0 13:51 ?        00:00:00 [idle_inject/0]
+root          23       2  0 13:51 ?        00:00:00 [cpuhp/0]
+root          24       2  0 13:51 ?        00:00:00 [cpuhp/1]
+root          25       2  0 13:51 ?        00:00:00 [idle_inject/1]
+root          26       2  0 13:51 ?        00:00:00 [migration/1]
+root          27       2  0 13:51 ?        00:00:01 [ksoftirqd/1]
+root          29       2  0 13:51 ?        00:00:00 [kworker/1:0H-events_highpri]
+root          32       2  0 13:51 ?        00:00:00 [kdevtmpfs]
+root          33       2  0 13:51 ?        00:00:00 [kworker/R-inet_frag_wq]
+root          34       2  0 13:51 ?        00:00:00 [kauditd]
+root          35       2  0 13:51 ?        00:00:00 [khungtaskd]
+root          36       2  0 13:51 ?        00:00:00 [oom_reaper]
+root          38       2  0 13:51 ?        00:00:00 [kworker/R-writeback]
+root          39       2  0 13:51 ?        00:00:00 [kcompactd0]
+root          41       2  0 13:51 ?        00:00:00 [ksmd]
+root          42       2  0 13:51 ?        00:00:00 [khugepaged]
+root          43       2  0 13:51 ?        00:00:00 [kworker/R-kintegrityd]
+root          44       2  0 13:51 ?        00:00:00 [kworker/R-kblockd]
+root          45       2  0 13:51 ?        00:00:00 [kworker/R-blkcg_punt_bio]
+root          46       2  0 13:51 ?        00:00:00 [irq/9-acpi]
+root          47       2  0 13:51 ?        00:00:00 [kworker/R-tpm_dev_wq]
+root          48       2  0 13:51 ?        00:00:00 [kworker/R-ata_sff]
+root          49       2  0 13:51 ?        00:00:00 [kworker/R-md]
+root          50       2  0 13:51 ?        00:00:00 [kworker/R-md_bitmap]
+root          51       2  0 13:51 ?        00:00:00 [kworker/R-edac-poller]
+root          52       2  0 13:51 ?        00:00:00 [kworker/R-devfreq_wq]
+root          53       2  0 13:51 ?        00:00:00 [watchdogd]
+root          54       2  0 13:51 ?        00:00:00 [kworker/0:1H-kblockd]
+root          55       2  0 13:51 ?        00:00:00 [kswapd0]
+root          57       2  0 13:51 ?        00:00:00 [ecryptfs-kthread]
+root          58       2  0 13:51 ?        00:00:00 [kworker/R-kthrotld]
+root          59       2  0 13:51 ?        00:00:00 [kworker/R-acpi_thermal_pm]
+root          61       2  0 13:51 ?        00:00:00 [scsi_eh_0]
+root          62       2  0 13:51 ?        00:00:00 [kworker/R-scsi_tmf_0]
+root          63       2  0 13:51 ?        00:00:00 [scsi_eh_1]
+root          64       2  0 13:51 ?        00:00:00 [kworker/R-scsi_tmf_1]
+root          67       2  0 13:51 ?        00:00:00 [kworker/R-mld]
+root          68       2  0 13:51 ?        00:00:00 [kworker/R-ipv6_addrconf]
+root          69       2  0 13:51 ?        00:00:00 [kworker/u8:1-ipv6_addrconf]
+root          76       2  0 13:51 ?        00:00:00 [kworker/R-kstrp]
+root          78       2  0 13:51 ?        00:00:00 [kworker/u11:0]
+root          79       2  0 13:51 ?        00:00:00 [kworker/u12:0-ttm]
+root          80       2  0 13:51 ?        00:00:00 [kworker/u13:0]
+root          85       2  0 13:51 ?        00:00:00 [kworker/R-cryptd]
+root          94       2  0 13:51 ?        00:00:00 [kworker/R-charger_manager]
+root         147       2  0 13:51 ?        00:00:00 [scsi_eh_2]
+root         148       2  0 13:51 ?        00:00:00 [kworker/R-scsi_tmf_2]
+root         183       2  0 13:52 ?        00:00:00 [kworker/R-raid5wq]
+root         229       2  0 13:52 ?        00:00:00 [jbd2/sda3-8]
+root         230       2  0 13:52 ?        00:00:00 [kworker/R-ext4-rsv-conversion]
+root         280       1  0 13:52 ?        00:00:00 /usr/lib/systemd/systemd-journald
+root         333       1  0 13:52 ?        00:00:00 /usr/lib/systemd/systemd-udevd
+root         339       2  0 13:52 ?        00:00:00 [irq/18-vmwgfx]
+root         340       2  0 13:52 ?        00:00:00 [kworker/R-ttm]
+root         346       2  0 13:52 ?        00:00:00 [psimon]
+root         435       2  0 13:52 ?        00:00:00 [kworker/R-iprt-VBoxWQueue]
+systemd+     507       1  0 13:52 ?        00:00:00 /usr/lib/systemd/systemd-resolved
+root         611       1  0 13:52 ?        00:00:00 /usr/libexec/accounts-daemon
+avahi        613       1  0 13:52 ?        00:00:00 avahi-daemon: running [julkos-VirtualBox.local]
+root         615       1  0 13:52 ?        00:00:00 /usr/sbin/cron -f -P
+message+     616       1  0 13:52 ?        00:00:02 @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+root         621       1  0 13:52 ?        00:00:00 /usr/sbin/irqbalance
+polkitd      624       1  0 13:52 ?        00:00:00 /usr/lib/polkit-1/polkitd --no-debug
+root         625       1  0 13:52 ?        00:00:00 /usr/libexec/power-profiles-daemon
+root         627       1  0 13:52 ?        00:00:00 /usr/libexec/switcheroo-control
+root         628       1  0 13:52 ?        00:00:00 /usr/lib/systemd/systemd-logind
+root         629       1  0 13:52 ?        00:00:01 /usr/bin/touchegg --daemon
+root         631       1  0 13:52 ?        00:00:00 /usr/libexec/udisks2/udisksd
+avahi        636     613  0 13:52 ?        00:00:00 avahi-daemon: chroot helper
+syslog       700       1  0 13:52 ?        00:00:00 /usr/sbin/rsyslogd -n -iNONE
+root         704       1  0 13:52 ?        00:00:00 /usr/sbin/NetworkManager --no-daemon
+root         710       1  0 13:52 ?        00:00:00 /usr/sbin/wpa_supplicant -u -s -O DIR=/run/wpa_supplicant GROUP=netdev
+root         734       1  0 13:52 ?        00:00:00 /usr/sbin/ModemManager
+root        1000       2  0 13:52 ?        00:00:00 [psimon]
+root        1028       1  0 13:52 ?        00:00:00 /usr/sbin/cupsd -l
+root        1042       1  0 13:52 ?        00:00:14 /usr/bin/containerd
+lp          1054    1028  0 13:52 ?        00:00:00 /usr/lib/cups/notifier/dbus dbus://
+lp          1055    1028  0 13:52 ?        00:00:00 /usr/lib/cups/notifier/dbus dbus://
+cups-br+    1079       1  0 13:52 ?        00:00:00 /usr/sbin/cups-browsed
+root        1092       1  0 13:52 ?        00:00:00 /usr/sbin/lightdm
+kernoops    1093       1  0 13:52 ?        00:00:00 /usr/sbin/kerneloops --test
+kernoops    1114       1  0 13:52 ?        00:00:00 /usr/sbin/kerneloops
+root        1125       2  0 13:52 ?        00:00:00 [kworker/R-iprt-VBoxWQueue]
+root        1130       1  0 13:52 ?        00:00:08 /usr/bin/VBoxDRMClient
+root        1132       1  0 13:52 ?        00:00:02 /usr/sbin/VBoxService --pidfile /var/run/vboxadd-service.sh
+root        1136       2  0 13:52 ?        00:00:00 [iprt-VBoxTscThread]
+root        1138    1092  0 13:52 tty7     00:00:19 /usr/lib/xorg/Xorg -core :0 -seat seat0 -auth /var/run/lightdm/root/:0 -nolisten tcp vt7 -novtswitch
+root        1161       1  0 13:52 tty1     00:00:00 /sbin/agetty -o -p -- \u --noclear - linux
+root        1168       1  0 13:52 ?        00:00:02 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+root        1177       2  0 13:52 ?        00:00:00 [kworker/u12:1]
+rtkit       1329       1  0 13:52 ?        00:00:00 /usr/libexec/rtkit-daemon
+root        1479       2  0 13:52 ?        00:00:00 [kworker/u9:6-events_unbound]
+root        1524       1  0 13:52 ?        00:00:00 /usr/libexec/upowerd
+root        1533    1092  0 13:52 ?        00:00:00 lightdm --session-child 13 20
+julkos      1562       1  0 13:55 ?        00:00:00 /usr/lib/systemd/systemd --user
+julkos      1563    1562  0 13:55 ?        00:00:00 (sd-pam)
+julkos      1575    1562  0 13:55 ?        00:00:00 /usr/bin/pipewire
+julkos      1577    1562  0 13:55 ?        00:00:00 /usr/bin/pipewire -c filter-chain.conf
+julkos      1578    1562  0 13:55 ?        00:00:00 /usr/bin/wireplumber
+julkos      1579    1562  0 13:55 ?        00:00:00 /usr/bin/pipewire-pulse
+julkos      1580    1562  0 13:55 ?        00:00:00 /usr/bin/dbus-daemon --session --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+julkos      1581    1562  0 13:55 ?        00:00:00 /usr/bin/gnome-keyring-daemon --foreground --components=pkcs11,secrets --control-directory=/run/user/1000/keyring
+julkos      1600    1533  0 13:55 ?        00:00:00 /usr/lib/x86_64-linux-gnu/cinnamon-session-binary --session cinnamon
+julkos      1734       1  0 13:55 ?        00:00:00 /usr/bin/VBoxClient --clipboard
+julkos      1736    1734  0 13:55 ?        00:00:00 /usr/bin/VBoxClient --clipboard
+julkos      1742       1  0 13:55 ?        00:00:00 /usr/bin/VBoxClient --seamless
+julkos      1744    1742  0 13:55 ?        00:00:05 /usr/bin/VBoxClient --seamless
+julkos      1751       1  0 13:55 ?        00:00:00 /usr/bin/VBoxClient --draganddrop
+julkos      1752    1751  0 13:55 ?        00:00:22 /usr/bin/VBoxClient --draganddrop
+julkos      1767       1  0 13:55 ?        00:00:00 /usr/bin/VBoxClient --vmsvga-session
+julkos      1768    1767  0 13:55 ?        00:00:02 /usr/bin/VBoxClient --vmsvga-session
+julkos      1858    1600  0 13:55 ?        00:00:00 /usr/bin/csd-keyboard
+julkos      1861    1600  0 13:55 ?        00:00:00 /usr/bin/csd-settings-remap
+julkos      1862    1600  0 13:55 ?        00:00:00 /usr/bin/csd-a11y-settings
+julkos      1868    1600  0 13:55 ?        00:00:00 /usr/bin/csd-xsettings
+julkos      1871    1600  0 13:55 ?        00:00:00 /usr/bin/csd-color
+julkos      1874    1600  0 13:55 ?        00:00:00 /usr/bin/csd-screensaver-proxy
+julkos      1875    1600  0 13:55 ?        00:00:00 /usr/bin/csd-wacom
+julkos      1879    1600  0 13:55 ?        00:00:00 /usr/bin/csd-automount
+julkos      1881    1600  0 13:55 ?        00:00:00 /usr/bin/csd-background
+julkos      1884    1600  0 13:55 ?        00:00:00 /usr/bin/csd-clipboard
+julkos      1885    1600  0 13:55 ?        00:00:00 /usr/bin/csd-power
+julkos      1887    1562  0 13:55 ?        00:00:00 /usr/libexec/gvfsd
+julkos      1890    1600  0 13:55 ?        00:00:00 /usr/bin/csd-media-keys
+julkos      1898    1562  0 13:55 ?        00:00:00 /usr/libexec/gvfsd-fuse /run/user/1000/gvfs -f
+julkos      1904    1600  0 13:55 ?        00:00:00 /usr/bin/csd-housekeeping
+julkos      1906    1600  0 13:55 ?        00:00:00 /usr/bin/csd-print-notifications
+julkos      1913    1562  0 13:55 ?        00:00:00 /usr/libexec/dconf-service
+julkos      1916    1562  0 13:55 ?        00:00:00 /usr/libexec/at-spi-bus-launcher
+julkos      1928    1916  0 13:55 ?        00:00:00 /usr/bin/dbus-daemon --config-file=/usr/share/defaults/at-spi2/accessibility.conf --nofork --print-address 11 --address=unix:path=/run/user/1000/at-spi/bus_0
+julkos      1942    1562  0 13:55 ?        00:00:00 /usr/libexec/at-spi2-registryd --use-gnome-session
+julkos      1957    1562  0 13:55 ?        00:00:00 /usr/libexec/gvfs-udisks2-volume-monitor
+colord      1964       1  0 13:55 ?        00:00:00 /usr/libexec/colord
+julkos      1989    1562  0 13:55 ?        00:00:00 /usr/libexec/gvfs-afc-volume-monitor
+julkos      1997       1  0 13:55 ?        00:00:00 /usr/libexec/csd-printer
+julkos      1998    1562  0 13:55 ?        00:00:00 /usr/libexec/gvfs-gphoto2-volume-monitor
+julkos      2007    1562  0 13:55 ?        00:00:00 /usr/libexec/gvfs-goa-volume-monitor
+julkos      2015    1562  0 13:55 ?        00:00:00 /usr/libexec/goa-daemon
+julkos      2030    1562  0 13:55 ?        00:00:00 /usr/libexec/goa-identity-service
+julkos      2037    1562  0 13:55 ?        00:00:00 /usr/libexec/gvfs-mtp-volume-monitor
+julkos      2042    1600  0 13:55 ?        00:00:00 cinnamon-launcher
+julkos      2053    2042  1 13:55 ?        00:00:25 cinnamon --replace
+julkos      2072    1600  0 13:55 ?        00:00:00 /usr/lib/x86_64-linux-gnu/xapps/xapp-sn-watcher
+julkos      2093    1600  0 13:55 ?        00:00:00 /usr/libexec/evolution-data-server/evolution-alarm-notify
+julkos      2096    1600  0 13:55 ?        00:00:00 /usr/bin/python3 /usr/bin/blueman-applet
+julkos      2100    1600  0 13:55 ?        00:00:00 /usr/libexec/geoclue-2.0/demos/agent
+julkos      2103    1600  0 13:55 ?        00:00:01 /usr/bin/nemo-desktop
+julkos      2107    1600  0 13:55 ?        00:00:00 cinnamon-killer-daemon
+julkos      2196    1562  0 13:55 ?        00:00:00 /usr/libexec/evolution-source-registry
+julkos      2211    1562  0 13:55 ?        00:00:00 /usr/libexec/evolution-calendar-factory
+julkos      2215    1562  0 13:55 ?        00:00:00 /usr/libexec/bluetooth/obexd
+julkos      2229    1562  0 13:55 ?        00:00:00 /usr/libexec/evolution-addressbook-factory
+julkos      2307    1887  0 13:55 ?        00:00:00 /usr/libexec/gvfsd-trash --spawner :1.21 /org/gtk/gvfs/exec_spaw/0
+julkos      2319    1562  0 13:55 ?        00:00:00 /usr/libexec/gvfsd-metadata
+julkos      2357    1562  0 13:55 ?        00:00:03 /usr/libexec/gnome-terminal-server
+julkos      2362    1562  0 13:55 ?        00:00:00 /usr/libexec/xdg-desktop-portal
+julkos      2367    1562  0 13:55 ?        00:00:00 /usr/libexec/xdg-permission-store
+julkos      2372    1562  0 13:55 ?        00:00:00 /usr/libexec/xdg-document-portal
+root        2378    2372  0 13:55 ?        00:00:00 fusermount3 -o rw,nosuid,nodev,fsname=portal,auto_unmount,subtype=portal -- /run/user/1000/doc
+julkos      2381    1562  0 13:55 ?        00:00:00 /usr/libexec/xdg-desktop-portal-xapp
+julkos      2389    1562  0 13:55 ?        00:00:00 /usr/libexec/xdg-desktop-portal-gtk
+julkos      2400    2357  0 13:55 pts/0    00:00:00 bash
+root        2407    2400  0 13:55 pts/0    00:00:00 sudo su
+root        2408    2407  0 13:55 pts/1    00:00:00 sudo su
+root        2409    2408  0 13:55 pts/1    00:00:00 su
+root        2410    2409  0 13:55 pts/1    00:00:00 bash
+julkos      2430       1  0 13:55 ?        00:00:00 mintUpdate
+julkos      2484    1600  0 13:55 ?        00:00:00 /usr/bin/python3 /usr/share/system-config-printer/applet.py
+julkos      2494       1  0 13:55 ?        00:00:11 mintreport-tray
+root        2524       2  0 14:02 ?        00:00:00 [kworker/u10:0-events_unbound]
+root        2910       2  0 14:05 ?        00:00:00 [kworker/1:1H-kblockd]
+root        2922       2  0 14:06 ?        00:00:02 [kworker/1:2-events]
+root        2936       2  0 14:06 ?        00:00:00 [kworker/0:0H-kblockd]
+root        3340       2  0 14:11 ?        00:00:00 [kworker/u10:2-events_power_efficient]
+root        3343       2  0 14:12 ?        00:00:00 [kworker/1:0-events]
+root        3344       2  0 14:12 ?        00:00:02 [kworker/0:0-events]
+root        3345       2  0 14:14 ?        00:00:00 [kworker/u9:1-kvfree_rcu_reclaim]
+root        3358       2  0 14:17 ?        00:00:00 [kworker/u10:1-flush-8:0]
+root        3359       2  0 14:17 ?        00:00:00 [kworker/0:1-cgroup_destroy]
+root        3386       2  0 14:25 ?        00:00:00 [kworker/u9:0-events_power_efficient]
+root        3395       2  0 14:30 ?        00:00:00 [kworker/u10:3-kvfree_rcu_reclaim]
+root        3398       2  0 14:30 ?        00:00:00 [kworker/0:2-events]
+root        3402       2  0 14:32 ?        00:00:00 [kworker/u9:2-flush-8:0]
+root        3404    2410  0 14:34 pts/1    00:00:00 ps -ef
